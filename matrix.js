@@ -1,4 +1,4 @@
-// Feature matrix renderer (CompetitionScanner and pages like it). GPL-3.0-or-later.
+// Feature matrix renderer (FPV Lap Timer Superpage and pages like it). GPL-3.0-or-later.
 // Reads data.json next to the page:
 //   { title, subject, updated, note, statuses: {y,p,d,n}, projects: [...], groups: [{group, features: [{id, label, hint, cells}]}], updates: [...] }
 // A project: { id, name, by, home, repo, image, emulator, emulator_label, emulators: [{label,url}], license, hardware, summary, pinned }
@@ -43,7 +43,7 @@
     const legend = $("div", { class: "legend", "aria-label": "Legend" },
       ...["y", "p", "d", "n"].map((s) => $("span", {}, $("i", { class: "mark " + s }), labels[s])));
     root.append($("header", { class: "top" },
-      $("div", {}, $("h1", {}, d.title.replace(/Scanner$/, ""), $("span", {}, /Scanner$/.test(d.title) ? "Scanner" : "")),
+      $("div", {}, $("h1", {}, ...(() => { const m = d.title.match(/^(.*?)(Scanner|\s\S+)$/) || [, d.title, ""]; return [m[1], $("span", {}, m[2])]; })()),
         $("p", { class: "sub" }, `${d.subject}: ${order.length} projects, ${total} features. ${d.note || ""}`)),
       $("div", { class: "controls" }, legend,
         $("label", { for: "show-notes" }, notesBox, "Show notes"),

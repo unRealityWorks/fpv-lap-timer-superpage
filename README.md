@@ -1,4 +1,4 @@
-# CompetitionScanner
+# FPV Lap Timer Superpage
 
 A feature matrix of ESP32 FPV lap timers: one column per project, one row per feature, a mark in each cell.
 
