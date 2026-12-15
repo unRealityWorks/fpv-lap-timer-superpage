@@ -42,8 +42,6 @@
    "home": "https://fpvgate.xyz",
    "repo": "https://github.com/LouisHitchcock/FPVGate",
    "image": "img/fpvgate.jpg",
-   "emulator": "emu/fpvgate.html",
-   "emulator_label": "Emulator (1.9.0-rc.4)",
    "license": "CC BY-NC-SA 4.0",
    "hardware": "ESP32-S3 gate + RX5808 or C5MK receiver; shop sells AIO gates",
    "summary": "Most complete standalone timer: Event Mode with Elo seeding, Visual Marshal, voices, themes, webhooks."
@@ -66,8 +64,6 @@
    "home": "https://bli-blu-bla.github.io/fpv-laptimer/",
    "repo": "https://github.com/bli-blu-bla/fpv-laptimer",
    "image": "img/fpv-laptimer.jpg",
-   "emulator": "emu/fpv-laptimer.html",
-   "emulator_label": "Emulator (as of 11-01)",
    "license": "GPL-3.0",
    "hardware": "Two ESP32-C5 boards at the gate (+ release gate) on USB to a Raspberry Pi server",
    "summary": "Pi server in Rust: automatic thresholds, release gate against cut corners, marshaling on the graph, API and hooks."
@@ -79,8 +75,6 @@
    "home": "https://lapdog.funkynerd.com",
    "repo": "https://github.com/FunkyNERD/lapdog-firmware",
    "image": "img/lapdog.jpg",
-   "emulator": "emu/lapdog.html",
-   "emulator_label": "Touch emulator",
    "license": "GPL-3.0",
    "hardware": "One ESP32-C5 per pilot (mini, 1.47\" or 3.5\" touch board); Android app; website",
    "summary": "Personal timer: one channel per board, goggle OSD over ESP-NOW, Android app, heats synced to its website."
