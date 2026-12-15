@@ -2,7 +2,7 @@
 
 A feature matrix of ESP32 FPV lap timers: one column per project, one row per feature, a mark in each cell.
 
-**Open it:** https://unrealityworks.github.io/competition-scanner/
+**Open it:** https://unrealityworks.github.io/fpv-lap-timer-superpage/
 
 Marks come from each project's own README and docs, checked on the date shown at the top of the page.
 "Not found" means the project's docs don't mention the feature, not that it can't do it. Corrections are
