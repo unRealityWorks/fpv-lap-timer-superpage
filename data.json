@@ -1,0 +1,1901 @@
+{
+ "title": "CompetitionScanner",
+ "subject": "ESP32 FPV lap timers",
+ "owner_project": "widscan58lcd",
+ "updated": "2026-12-14",
+ "statuses": {
+  "y": "Has it",
+  "p": "Partly, limited or not yet proven",
+  "d": "Planned or discussed",
+  "n": "Not found"
+ },
+ "note": "From each project's README and docs, 2026-12-14. \"Not found\" means its docs don't mention it.",
+ "projects": [
+  {
+   "id": "widscan58",
+   "name": "widscan58",
+   "by": "CapnBry",
+   "home": "https://github.com/CapnBry/widscan58",
+   "repo": "https://github.com/CapnBry/widscan58",
+   "image": "img/widscan58.jpg",
+   "emulator": "https://capnbry.github.io/widscan58/?sim",
+   "emulator_label": "Official simulator",
+   "license": "GPL-3.0",
+   "hardware": "ESP32-C5 on USB, or with a 2.8\" CYD touch display",
+   "pinned": true,
+   "summary": "The scanner and C5 lap timer everything here grew from: spectrum, power meter, 8-seat RotorHazard node, Web Serial page, and now a stand-alone touch display."
+  },
+  {
+   "id": "widscan58lcd",
+   "name": "FPV 9000",
+   "by": "ours",
+   "image": "img/widscan58lcd.jpg",
+   "license": "GPL-3.0-or-later",
+   "hardware": "ESP32-S3 (3.5\" touch, 1.47\" or headless) + ESP32-C5",
+   "pinned": true,
+   "summary": "widscan58's C5 with an S3 unit (called widscan58LCD until 2026-11-21): screen, Wi-Fi page for viewers, practice and race modes, lap log, a 2.4 GHz page, DOOM."
+  },
+  {
+   "id": "fpvgate",
+   "name": "FPVGate",
+   "by": "LouisHitchcock",
+   "home": "https://fpvgate.xyz",
+   "repo": "https://github.com/LouisHitchcock/FPVGate",
+   "image": "img/fpvgate.jpg",
+   "emulator": "emu/fpvgate.html",
+   "emulator_label": "Emulator (1.9.0-rc.4)",
+   "license": "CC BY-NC-SA 4.0",
+   "hardware": "ESP32-S3 gate + RX5808 or C5MK receiver; shop sells AIO gates",
+   "summary": "Most complete standalone timer: Event Mode with Elo seeding, Visual Marshal, voices, themes, webhooks."
+  },
+  {
+   "id": "yanazoo",
+   "name": "FPV C5 Lap Timer",
+   "by": "yanazoo",
+   "home": "https://github.com/yanazoo/FPV-C5-Lap-Timer",
+   "repo": "https://github.com/yanazoo/FPV-C5-Lap-Timer",
+   "image": "img/yanazoo.jpg",
+   "license": "see repo",
+   "hardware": "XIAO ESP32-S3 (Sense) + XIAO ESP32-C5 (C5MK) + ESP-NOW bridge",
+   "summary": "8 pilots, laps on HDZero goggles through ELRS backpacks, tournaments with lives, director's switch, microphone start, SD records; a carrier board and case."
+  },
+  {
+   "id": "fpv-laptimer",
+   "name": "fpv-laptimer",
+   "by": "bli-blu-bla",
+   "home": "https://bli-blu-bla.github.io/fpv-laptimer/",
+   "repo": "https://github.com/bli-blu-bla/fpv-laptimer",
+   "image": "img/fpv-laptimer.jpg",
+   "emulator": "emu/fpv-laptimer.html",
+   "emulator_label": "Emulator (as of 11-01)",
+   "license": "GPL-3.0",
+   "hardware": "Two ESP32-C5 boards at the gate (+ release gate) on USB to a Raspberry Pi server",
+   "summary": "Pi server in Rust: automatic thresholds, release gate against cut corners, marshaling on the graph, API and hooks."
+  },
+  {
+   "id": "lapdog",
+   "name": "LapDog",
+   "by": "jamiecarl / FunkyNERD",
+   "home": "https://lapdog.funkynerd.com",
+   "repo": "https://github.com/FunkyNERD/lapdog-firmware",
+   "image": "img/lapdog.jpg",
+   "emulator": "emu/lapdog.html",
+   "emulator_label": "Touch emulator",
+   "license": "GPL-3.0",
+   "hardware": "One ESP32-C5 per pilot (mini, 1.47\" or 3.5\" touch board); Android app; website",
+   "summary": "Personal timer: one channel per board, goggle OSD over ESP-NOW, Android app, heats synced to its website."
+  },
+  {
+   "id": "c5mk",
+   "name": "FPVGate C5MK",
+   "by": "LouisHitchcock",
+   "home": "https://github.com/LouisHitchcock/FPVGateC5MK",
+   "repo": "https://github.com/LouisHitchcock/FPVGateC5MK",
+   "image": "img/c5mk.jpg",
+   "emulator": "https://c5mk.fpvgate.xyz/timer/",
+   "emulator_label": "Browser timer (needs a C5)",
+   "license": "CC BY-NC-SA 4.0",
+   "hardware": "ESP32-C5 (C5-Zero, XIAO C5) on USB or UART",
+   "summary": "8-pilot receiver firmware: native RotorHazard nodes, FPVGate's receiver, a browser timer and a dashboard."
+  },
+  {
+   "id": "slaprf",
+   "name": "SlapRF",
+   "by": "kaack",
+   "home": "https://slaprf.app",
+   "repo": "https://github.com/kaack/SlapRF",
+   "image": "img/slaprf.jpg",
+   "emulator": "https://slaprf.app",
+   "emulator_label": "Official live demo",
+   "license": "GPL-3.0 / Fair Source 0.9",
+   "hardware": "XIAO ESP32-C5 per gate on LiPo (Bluetooth, USB or a PoE bridge); app on a laptop, Pi, Android or iPad",
+   "summary": "Race management app: brackets, MultiGP sync, sector splits from up to 6 C5 gates; also runs RotorHazard and LapRF 8-Way hardware, and emulates LapRF for LiveTime."
+  },
+  {
+   "id": "racetimer",
+   "name": "racetimer",
+   "by": "geekhostuk",
+   "home": "https://github.com/geekhostuk/racetimer",
+   "repo": "https://github.com/geekhostuk/racetimer",
+   "image": "",
+   "emulator": "",
+   "license": "GPL-3.0",
+   "hardware": "Two C5s (widscan58) in opposite gate corners + an ESP32 controller",
+   "summary": "Two receivers per gate: a lap counts only when both see the quad equally (over / under detection)."
+  },
+  {
+   "id": "c5lap",
+   "name": "C5LAP",
+   "by": "Twotoz",
+   "home": "https://github.com/Twotoz/C5LAP",
+   "repo": "https://github.com/Twotoz/C5LAP",
+   "image": "img/c5lap.jpg",
+   "emulator": "",
+   "license": "none yet",
+   "hardware": "ESP32-C5 on USB (planned)",
+   "summary": "Research stage only (from the C5VRX author); no firmware yet."
+  },
+  {
+   "id": "starforge",
+   "name": "StarForge Legacy",
+   "by": "RaceFPV",
+   "home": "https://github.com/RaceFPV/starforge-legacy",
+   "repo": "https://github.com/RaceFPV/starforge-legacy",
+   "image": "",
+   "emulator": "",
+   "license": "none stated",
+   "hardware": "ESP32 + RX5808, or an ESP32-C5 alone (XIAO C5), on USB or UART to RotorHazard",
+   "summary": "RotorHazard node firmware for many ESP32 boards; its C5 build uses the chip's own radio for up to eight pilots, and a RotorHazard plugin flashes bare C5s."
+  },
+  {
+   "id": "oft",
+   "name": "Open FPV Timer (OFT)",
+   "by": "Open-FPV-Timer",
+   "home": "https://github.com/Open-FPV-Timer/oft-spec",
+   "repo": "https://github.com/Open-FPV-Timer/oft",
+   "image": "img/oft.jpg",
+   "emulator": "",
+   "emulator_label": "",
+   "emulators": [],
+   "license": "GPL-3.0 (code), CC BY 4.0 (spec)",
+   "hardware": "XIAO ESP32-C5 Nodes (a widscan58 fork) on an RP2350-POE-ETH Timer, or a Raspberry Pi; PoE",
+   "summary": "An open timer protocol (HTTP + WebSocket): C5 Nodes stream levels to a wired PoE Timer that detects and timestamps passes; races stay in RotorHazard (plugin) or other software. Started 2026-11-11; the Timer hardware is not run yet.",
+   "pinned": false
+  },
+  {
+   "id": "helicrono",
+   "name": "Helicrono",
+   "by": "samarober",
+   "home": "https://github.com/samarober/fpv-lap-timer",
+   "repo": "https://github.com/samarober/fpv-lap-timer",
+   "image": "img/helicrono.jpg",
+   "license": "MIT",
+   "hardware": "ESP32 DevKit + the 5.8 GHz receiver board of an FPV monitor (its RSSI pin)",
+   "summary": "One-pilot practice timer: its own Wi-Fi, a phone page in Spanish with spoken laps, beeps, a live RSSI scope and CSV export. v0.2 flight-tested, v0.3 not yet."
+  },
+  {
+   "id": "chrono-fpv",
+   "name": "Chrono FPV",
+   "by": "Lesmafpv",
+   "home": "https://lesmafpv.github.io/chrono-fpv/",
+   "repo": "https://github.com/Lesmafpv/chrono-fpv",
+   "image": "img/chrono-fpv.jpg",
+   "license": "CC BY-NC-SA 4.0",
+   "hardware": "An Android phone + a C5MK receiver on USB-C; optional XIAO ESP32-S3 for HDZero OSD",
+   "summary": "Unofficial Android app for FPVGate C5MK (beta): 5 race modes, start lights, voice, a training coach, stats by pilot and drone, receiver updates from the app."
+  }
+ ],
+ "groups": [
+  {
+   "group": "Hardware and radio",
+   "features": [
+    {
+     "id": "c5",
+     "label": "ESP32-C5 radio as the receiver",
+     "hint": "",
+     "cells": {
+      "widscan58": "y",
+      "widscan58lcd": "y",
+      "fpvgate": [
+       "y",
+       "with C5MK; RX5808 for one pilot"
+      ],
+      "yanazoo": [
+       "y",
+       "C5MK"
+      ],
+      "fpv-laptimer": "y",
+      "lapdog": "y",
+      "c5mk": "y",
+      "slaprf": "y",
+      "racetimer": [
+       "y",
+       "widscan58 firmware"
+      ],
+      "c5lap": [
+       "d",
+       "research"
+      ],
+      "starforge": [
+       "y",
+       "XIAO C5: the chip's own radio"
+      ],
+      "oft": [
+       "y",
+       "XIAO C5 Node, a widscan58 fork"
+      ],
+      "chrono-fpv": [
+       "y",
+       "C5MK receiver"
+      ]
+     }
+    },
+    {
+     "id": "rx5808",
+     "label": "RX5808 receivers",
+     "hint": "",
+     "cells": {
+      "fpvgate": "y",
+      "starforge": "y",
+      "oft": [
+       "d",
+       "STM32 RX5808 node firmware started 11-21"
+      ],
+      "helicrono": [
+       "p",
+       "an FPV monitor's receiver module"
+      ]
+     }
+    },
+    {
+     "id": "multi",
+     "label": "Several pilots from one receiver",
+     "hint": "",
+     "cells": {
+      "widscan58": [
+       "y",
+       "8 seats"
+      ],
+      "widscan58lcd": [
+       "y",
+       "8 seats"
+      ],
+      "fpvgate": [
+       "y",
+       "8 with C5MK"
+      ],
+      "yanazoo": [
+       "y",
+       "8"
+      ],
+      "fpv-laptimer": "y",
+      "lapdog": [
+       "n",
+       "one channel per board"
+      ],
+      "c5mk": [
+       "y",
+       "8 at ~1 kHz"
+      ],
+      "slaprf": [
+       "y",
+       "8"
+      ],
+      "racetimer": [
+       "p",
+       "3 Raceband channels in testing"
+      ],
+      "oft": [
+       "y",
+       "8 seats per Node"
+      ],
+      "starforge": [
+       "y",
+       "eight RotorHazard seats from one C5 (2.x)"
+      ],
+      "helicrono": [
+       "d",
+       "planned"
+      ],
+      "chrono-fpv": "y"
+     }
+    },
+    {
+     "id": "scanner",
+     "label": "Channel scanner / spectrum view",
+     "hint": "",
+     "cells": {
+      "widscan58": "y",
+      "widscan58lcd": [
+       "y",
+       "panorama and waterfall on the screen; a 2.4 GHz page too"
+      ],
+      "c5mk": [
+       "y",
+       "live spectrum with peak hold and a waterfall (1.3.0)"
+      ],
+      "oft": [
+       "p",
+       "inherited from widscan58"
+      ],
+      "slaprf": [
+       "p",
+       "spectrum and waterfall on the Debug page"
+      ]
+     }
+    },
+    {
+     "id": "powermeter",
+     "label": "VTX power meter",
+     "hint": "",
+     "cells": {
+      "widscan58": "y",
+      "widscan58lcd": [
+       "y",
+       "the page's power meter mode"
+      ],
+      "oft": [
+       "p",
+       "inherited from widscan58"
+      ]
+     }
+    },
+    {
+     "id": "standalone",
+     "label": "Runs at the field with no laptop or Pi",
+     "hint": "",
+     "cells": {
+      "widscan58": [
+       "y",
+       "with the CYD touch display"
+      ],
+      "widscan58lcd": "y",
+      "fpvgate": "y",
+      "yanazoo": "y",
+      "fpv-laptimer": [
+       "n",
+       "Raspberry Pi server"
+      ],
+      "lapdog": "y",
+      "c5mk": [
+       "p",
+       "phone or PC on USB"
+      ],
+      "slaprf": [
+       "p",
+       "laptop, Pi or Android phone"
+      ],
+      "racetimer": "y",
+      "oft": [
+       "p",
+       "PoE Timer box; races in RotorHazard"
+      ],
+      "helicrono": "y",
+      "chrono-fpv": [
+       "y",
+       "a phone and the receiver"
+      ]
+     }
+    },
+    {
+     "id": "touch",
+     "label": "Touch-screen unit",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "y",
+       "3.5\" Freenove"
+      ],
+      "fpvgate": [
+       "p",
+       "Waveshare S3-LCD-2, expert mode"
+      ],
+      "lapdog": [
+       "y",
+       "Waveshare C5 3.5\""
+      ],
+      "widscan58": [
+       "y",
+       "2.8\" CYD; 3.5\" ES3C35P experimental"
+      ]
+     }
+    },
+    {
+     "id": "smallscreen",
+     "label": "Small screen with a button",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "y",
+       "1.47\" unit, C5 linked; tilt-to-play DOOM, auto-flip"
+      ],
+      "lapdog": [
+       "y",
+       "1.47\" and C3 OLED"
+      ]
+     }
+    },
+    {
+     "id": "headless",
+     "label": "Headless unit with a status light",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "p",
+       "S3-Zero built, not on hardware"
+      ],
+      "fpvgate": [
+       "y",
+       "LEDs and buzzer"
+      ],
+      "yanazoo": "y",
+      "slaprf": "y",
+      "racetimer": "y",
+      "oft": "y"
+     }
+    },
+    {
+     "id": "battery",
+     "label": "Runs on a battery",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "d",
+       "1S LiPo on the BAT plug discussed"
+      ],
+      "lapdog": [
+       "y",
+       "AXP2101 on the touch board"
+      ],
+      "slaprf": [
+       "y",
+       "LiPo through a USB adapter"
+      ],
+      "helicrono": [
+       "d",
+       "planned for the gate node"
+      ]
+     }
+    },
+    {
+     "id": "multigate",
+     "label": "Several gates (splits)",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "d",
+       "linked units; a second receiver per gate"
+      ],
+      "fpv-laptimer": [
+       "p",
+       "a release gate before the finish"
+      ],
+      "slaprf": [
+       "y",
+       "up to 6 gates, S1-S4"
+      ],
+      "fpvgate": [
+       "p",
+       "split gates through its RotorHazard plugin"
+      ],
+      "helicrono": [
+       "d",
+       "gate + base over ESP-NOW planned"
+      ]
+     }
+    },
+    {
+     "id": "validate",
+     "label": "Rejects passes over, under or round the gate",
+     "hint": "",
+     "cells": {
+      "fpv-laptimer": [
+       "y",
+       "release gate"
+      ],
+      "racetimer": [
+       "y",
+       "two receivers: over / under"
+      ],
+      "widscan58lcd": [
+       "d",
+       "two receivers per gate, after racetimer"
+      ]
+     }
+    },
+    {
+     "id": "remoteid",
+     "label": "RemoteID receiver",
+     "hint": "Shows drones' RemoteID broadcasts nearby",
+     "cells": {
+      "widscan58": [
+       "y",
+       "on the CYD's own radios"
+      ],
+      "widscan58lcd": [
+       "d",
+       "planned (FIELD-TOOLS)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "group": "Connection and pages",
+   "features": [
+    {
+     "id": "ap",
+     "label": "Own Wi-Fi with a web page",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": "y",
+      "fpvgate": "y",
+      "yanazoo": "y",
+      "fpv-laptimer": [
+       "p",
+       "the Pi on a mini router"
+      ],
+      "racetimer": "y",
+      "helicrono": "y"
+     }
+    },
+    {
+     "id": "client",
+     "label": "Joins an existing Wi-Fi",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "d",
+       "idea"
+      ],
+      "fpvgate": [
+       "p",
+       "USB-C networking and Ethernet"
+      ],
+      "yanazoo": "y",
+      "fpv-laptimer": "y",
+      "lapdog": [
+       "p",
+       "for website sync only"
+      ]
+     }
+    },
+    {
+     "id": "webserial",
+     "label": "Web page over USB",
+     "hint": "",
+     "cells": {
+      "widscan58": "y",
+      "widscan58lcd": [
+       "y",
+       "the C5's own page"
+      ],
+      "fpvgate": [
+       "p",
+       "USB-C networking"
+      ],
+      "c5mk": "y",
+      "slaprf": "y",
+      "c5lap": [
+       "d",
+       "planned"
+      ],
+      "oft": [
+       "p",
+       "inherited from widscan58"
+      ]
+     }
+    },
+    {
+     "id": "ethernet",
+     "label": "Wired Ethernet",
+     "hint": "",
+     "cells": {
+      "fpvgate": [
+       "y",
+       "Waveshare S3-ETH"
+      ],
+      "oft": [
+       "p",
+       "PoE Timer, not run on hardware yet"
+      ],
+      "slaprf": [
+       "y",
+       "PoE Bridge"
+      ]
+     }
+    },
+    {
+     "id": "viewers",
+     "label": "Many people watching at once",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "y",
+       "4 (touch) / 6 (headless)"
+      ],
+      "fpvgate": "y",
+      "yanazoo": [
+       "y",
+       "spectator screen, set limits"
+      ],
+      "fpv-laptimer": [
+       "y",
+       "spectator view"
+      ],
+      "racetimer": [
+       "p",
+       "test page"
+      ],
+      "slaprf": [
+       "y",
+       "on the LAN"
+      ],
+      "helicrono": [
+       "p",
+       "several phones share its settings"
+      ]
+     }
+    },
+    {
+     "id": "admin",
+     "label": "View-only for viewers, admin to control",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "y",
+       "password or the unit's button"
+      ],
+      "yanazoo": [
+       "y",
+       "1-4 admins"
+      ],
+      "fpv-laptimer": "y",
+      "slaprf": [
+       "p",
+       "HTTP Basic Auth"
+      ]
+     }
+    },
+    {
+     "id": "qr",
+     "label": "Join by QR code",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "p",
+       "Invite a viewer on the page; screen QR planned"
+      ],
+      "yanazoo": "y"
+     }
+    },
+    {
+     "id": "captive",
+     "label": "Page opens by itself on joining",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": "y",
+      "fpvgate": "y"
+     }
+    },
+    {
+     "id": "android",
+     "label": "Android app",
+     "hint": "",
+     "cells": {
+      "widscan58": [
+       "p",
+       "page in Chrome; community APK"
+      ],
+      "lapdog": "y",
+      "slaprf": [
+       "y",
+       "Android app (APK)"
+      ],
+      "c5mk": [
+       "p",
+       "unofficial Chrono FPV app (beta)"
+      ],
+      "chrono-fpv": [
+       "y",
+       "the app itself (APK)"
+      ]
+     }
+    },
+    {
+     "id": "flasher",
+     "label": "Flash from the browser",
+     "hint": "",
+     "cells": {
+      "widscan58": "y",
+      "widscan58lcd": [
+       "d",
+       "one flasher for all boards planned"
+      ],
+      "fpvgate": "y",
+      "fpv-laptimer": "y",
+      "lapdog": "y",
+      "c5mk": "y",
+      "slaprf": [
+       "y",
+       "web flasher in the docs and the app"
+      ],
+      "oft": [
+       "y",
+       "widscan58's web flasher"
+      ],
+      "yanazoo": [
+       "y",
+       "web flasher page"
+      ]
+     }
+    },
+    {
+     "id": "ota",
+     "label": "Updates without USB",
+     "hint": "",
+     "cells": {
+      "fpvgate": [
+       "y",
+       "OTA, and the C5 over its link"
+      ],
+      "yanazoo": [
+       "y",
+       "online update from the timer's page (v2.2.1+)"
+      ],
+      "fpv-laptimer": [
+       "y",
+       "from the page"
+      ],
+      "c5mk": [
+       "y",
+       "from FPVGate over its link (1.3.0)"
+      ],
+      "oft": [
+       "p",
+       "Timer over the network; Node and STM32 nodes from the Timer page; untested on hardware"
+      ],
+      "chrono-fpv": [
+       "p",
+       "receiver updates from the app over USB"
+      ]
+     }
+    },
+    {
+     "id": "pwa",
+     "label": "Installable, works offline",
+     "hint": "",
+     "cells": {
+      "widscan58": "y",
+      "widscan58lcd": [
+       "p",
+       "the C5 page"
+      ],
+      "slaprf": [
+       "p",
+       "installable"
+      ]
+     }
+    },
+    {
+     "id": "i18n",
+     "label": "Several languages",
+     "hint": "",
+     "cells": {
+      "fpvgate": [
+       "y",
+       "5"
+      ],
+      "yanazoo": [
+       "p",
+       "Japanese UI, English docs"
+      ],
+      "helicrono": [
+       "d",
+       "Spanish only; English planned"
+      ],
+      "chrono-fpv": [
+       "y",
+       "French and English"
+      ]
+     }
+    },
+    {
+     "id": "themes",
+     "label": "Themes or dark mode",
+     "hint": "",
+     "cells": {
+      "widscan58": "y",
+      "widscan58lcd": "y",
+      "fpvgate": [
+       "y",
+       "23 themes"
+      ],
+      "fpv-laptimer": "y",
+      "helicrono": [
+       "p",
+       "a light mode for sunlight"
+      ],
+      "chrono-fpv": [
+       "y",
+       "5 themes"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "group": "Timing and detection",
+   "features": [
+    {
+     "id": "rhnode",
+     "label": "RotorHazard node",
+     "hint": "",
+     "cells": {
+      "widscan58": [
+       "y",
+       "8 seats on USB"
+      ],
+      "widscan58lcd": [
+       "y",
+       "through its C5"
+      ],
+      "fpvgate": [
+       "p",
+       "C5MK"
+      ],
+      "yanazoo": [
+       "p",
+       "C5MK alone"
+      ],
+      "c5mk": [
+       "y",
+       "8 nodes on USB"
+      ],
+      "starforge": [
+       "y",
+       "one pilot per board"
+      ],
+      "oft": [
+       "p",
+       "inherited from widscan58"
+      ]
+     }
+    },
+    {
+     "id": "rhplugin",
+     "label": "RotorHazard plugin or export",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "p",
+       "export of results"
+      ],
+      "fpvgate": [
+       "y",
+       "two-way plugin"
+      ],
+      "oft": [
+       "y",
+       "rh-oft: OFT seats in RotorHazard"
+      ]
+     }
+    },
+    {
+     "id": "rhnet",
+     "label": "RotorHazard over the network",
+     "hint": "no cable to the RH server",
+     "cells": {
+      "widscan58lcd": [
+       "d",
+       "S3 as a networked RH timer"
+      ],
+      "fpvgate": [
+       "y",
+       "plugin: passes stamped on the gate, RH sets frequencies and levels"
+      ]
+     }
+    },
+    {
+     "id": "livetime",
+     "label": "MultiGP LiveTime (LapRF)",
+     "hint": "",
+     "cells": {
+      "slaprf": "y",
+      "widscan58lcd": [
+       "d",
+       "LapRF emulation on TCP 5403 from the S3"
+      ]
+     }
+    },
+    {
+     "id": "calib",
+     "label": "Per-pilot Enter/Exit with a live graph",
+     "hint": "",
+     "cells": {
+      "widscan58": "y",
+      "widscan58lcd": "y",
+      "fpvgate": [
+       "y",
+       "wizard"
+      ],
+      "yanazoo": "y",
+      "fpv-laptimer": "y",
+      "lapdog": "y",
+      "c5mk": [
+       "p",
+       "browser timer"
+      ],
+      "slaprf": "y",
+      "racetimer": "y",
+      "oft": [
+       "p",
+       "manual EnterAt / ExitAt per seat"
+      ],
+      "helicrono": [
+       "y",
+       "live scope with enter/exit lines"
+      ],
+      "chrono-fpv": [
+       "p",
+       "gate calibration, pass margins"
+      ]
+     }
+    },
+    {
+     "id": "autothresh",
+     "label": "Automatic thresholds",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "y",
+       "suggest from a flight; Auto finds who flies"
+      ],
+      "fpvgate": [
+       "p",
+       "calibration wizard"
+      ],
+      "fpv-laptimer": [
+       "y",
+       "learns from the flight"
+      ],
+      "slaprf": [
+       "y",
+       "auto-calibrated Enter/Exit lines"
+      ]
+     }
+    },
+    {
+     "id": "crosstalk",
+     "label": "Doubtful passes marked (crosstalk, IMD)",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "p",
+       "built; tuning with real VTXs pending"
+      ]
+     }
+    },
+    {
+     "id": "stamps",
+     "label": "Passes timed on the receiver's clock",
+     "hint": "",
+     "cells": {
+      "widscan58": "y",
+      "widscan58lcd": "y",
+      "fpvgate": [
+       "y",
+       "C5MK"
+      ],
+      "yanazoo": [
+       "y",
+       "C5MK"
+      ],
+      "c5mk": "y",
+      "oft": [
+       "y",
+       "Node timestamps"
+      ],
+      "helicrono": "y",
+      "chrono-fpv": [
+       "y",
+       "C5MK times the passes"
+      ]
+     }
+    },
+    {
+     "id": "clocksync",
+     "label": "Clock sync between units",
+     "hint": "splits, several timers",
+     "cells": {
+      "widscan58lcd": [
+       "d",
+       "ESP-NOW or GPS"
+      ],
+      "fpvgate": [
+       "y",
+       "with RotorHazard"
+      ],
+      "slaprf": [
+       "y",
+       "hub and spokes"
+      ],
+      "oft": [
+       "y",
+       "Node clock map, NTP-style /time"
+      ]
+     }
+    },
+    {
+     "id": "precheck",
+     "label": "Pre-race check (all VTXs seen)",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "p",
+       "built; thresholds a guess"
+      ],
+      "chrono-fpv": [
+       "p",
+       "reception analysis with alerts"
+      ]
+     }
+    },
+    {
+     "id": "gatecam",
+     "label": "Gate camera checks passes",
+     "hint": "A high-speed camera at the gate to verify or correct passes",
+     "cells": {
+      "slaprf": [
+       "y",
+       "GateCam, up to 240 FPS"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "group": "Racing",
+   "features": [
+    {
+     "id": "practice",
+     "label": "Practice (free laps)",
+     "hint": "",
+     "cells": {
+      "widscan58": [
+       "y",
+       "lap timer page"
+      ],
+      "widscan58lcd": "y",
+      "fpvgate": "y",
+      "yanazoo": [
+       "p",
+       "a race without a limit"
+      ],
+      "fpv-laptimer": "y",
+      "lapdog": "y",
+      "c5mk": [
+       "y",
+       "browser timer"
+      ],
+      "slaprf": "y",
+      "helicrono": "y",
+      "chrono-fpv": "y"
+     }
+    },
+    {
+     "id": "formats",
+     "label": "Race formats",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "y",
+       "most laps, fastest N, first to X, fastest lap"
+      ],
+      "fpvgate": "y",
+      "yanazoo": [
+       "y",
+       "laps, best lap, time limit"
+      ],
+      "fpv-laptimer": [
+       "y",
+       "laps or time"
+      ],
+      "lapdog": [
+       "p",
+       "lap limit"
+      ],
+      "slaprf": [
+       "y",
+       "brackets, Chase the Ace, points mains"
+      ],
+      "c5mk": [
+       "p",
+       "browser timer: practice or race, 1-4 pilots"
+      ],
+      "chrono-fpv": [
+       "y",
+       "5 modes"
+      ]
+     }
+    },
+    {
+     "id": "starts",
+     "label": "Countdown and random start",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": "y",
+      "fpvgate": [
+       "p",
+       "countdown"
+      ],
+      "yanazoo": [
+       "y",
+       "start delay, ready, 3-2-1"
+      ],
+      "fpv-laptimer": [
+       "y",
+       "start tone"
+      ],
+      "lapdog": [
+       "p",
+       "staging, GO"
+      ],
+      "slaprf": [
+       "y",
+       "countdown horn"
+      ],
+      "chrono-fpv": [
+       "y",
+       "F1-style start lights"
+      ]
+     }
+    },
+    {
+     "id": "holeshot",
+     "label": "Hole shot / staggered start",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "y",
+       "hole shot, first lap, staggered"
+      ],
+      "yanazoo": [
+       "y",
+       "hole shot"
+      ],
+      "fpv-laptimer": [
+       "y",
+       "hole shot or flying start"
+      ]
+     }
+    },
+    {
+     "id": "falsestart",
+     "label": "False start detection",
+     "hint": "",
+     "cells": {
+      "yanazoo": [
+       "y",
+       "by microphone"
+      ],
+      "widscan58lcd": [
+       "d",
+       "arming lock (GoggleLink) and the mic"
+      ]
+     }
+    },
+    {
+     "id": "soundstart",
+     "label": "Start by sound or a radio switch",
+     "hint": "",
+     "cells": {
+      "yanazoo": [
+       "y",
+       "claps, air horn, director's switch"
+      ],
+      "widscan58lcd": [
+       "d",
+       "air horn start with a small AGC mic"
+      ],
+      "fpvgate": [
+       "p",
+       "ELRS radio switch; not tested on hardware"
+      ]
+     }
+    },
+    {
+     "id": "heats",
+     "label": "Pilot roster and heats",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": "y",
+      "fpvgate": "y",
+      "yanazoo": [
+       "y",
+       "pilot roster with heats per round"
+      ],
+      "fpv-laptimer": [
+       "p",
+       "pilots, no heats by design"
+      ],
+      "lapdog": [
+       "p",
+       "heat numbering"
+      ],
+      "slaprf": [
+       "y",
+       "check-in, heats"
+      ],
+      "helicrono": [
+       "p",
+       "sessions with medals"
+      ]
+     }
+    },
+    {
+     "id": "events",
+     "label": "Event mode with seeding",
+     "hint": "",
+     "cells": {
+      "fpvgate": [
+       "y",
+       "groups, Elo or lap-time seeding"
+      ],
+      "slaprf": [
+       "y",
+       "stages and brackets, MultiGP import"
+      ],
+      "yanazoo": [
+       "y",
+       "tournament: lives, handicaps, rounds to a final"
+      ]
+     }
+    },
+    {
+     "id": "marshal",
+     "label": "Marshaling on the signal graph",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "y",
+       "delete, restore, add; re-run with other thresholds"
+      ],
+      "fpvgate": [
+       "y",
+       "Visual Marshal"
+      ],
+      "yanazoo": [
+       "p",
+       "delete lap, +LAP"
+      ],
+      "fpv-laptimer": "y",
+      "slaprf": [
+       "y",
+       "Marshal Review on the RSSI trace"
+      ]
+     }
+    },
+    {
+     "id": "history",
+     "label": "Races kept across restarts",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": "y",
+      "fpvgate": "y",
+      "yanazoo": [
+       "y",
+       "SD"
+      ],
+      "fpv-laptimer": [
+       "y",
+       "database"
+      ],
+      "lapdog": "y",
+      "slaprf": [
+       "y",
+       "database on the laptop"
+      ],
+      "helicrono": [
+       "p",
+       "kept in each phone's browser"
+      ],
+      "chrono-fpv": "y"
+     }
+    },
+    {
+     "id": "laplog",
+     "label": "Every pass logged",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "y",
+       "~160,000 in flash"
+      ],
+      "fpvgate": [
+       "y",
+       "SD"
+      ],
+      "yanazoo": [
+       "y",
+       "SD"
+      ],
+      "fpv-laptimer": "y",
+      "slaprf": "y",
+      "helicrono": "y",
+      "chrono-fpv": "y"
+     }
+    },
+    {
+     "id": "export",
+     "label": "Export (CSV, JSON)",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": "y",
+      "fpvgate": "y",
+      "yanazoo": "y",
+      "fpv-laptimer": "y",
+      "c5mk": "y",
+      "helicrono": [
+       "y",
+       "CSV"
+      ],
+      "chrono-fpv": [
+       "y",
+       "CSV"
+      ]
+     }
+    },
+    {
+     "id": "stats",
+     "label": "Charts and statistics",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "p",
+       "results and fastest runs"
+      ],
+      "fpvgate": "y",
+      "yanazoo": [
+       "y",
+       "per-pilot trends"
+      ],
+      "fpv-laptimer": [
+       "p",
+       "best times"
+      ],
+      "slaprf": [
+       "y",
+       "section bottlenecks"
+      ],
+      "helicrono": [
+       "p",
+       "average, consistency, flight time"
+      ],
+      "chrono-fpv": [
+       "y",
+       "coach, comparisons, progress"
+      ]
+     }
+    },
+    {
+     "id": "tracks",
+     "label": "Track profiles",
+     "hint": "",
+     "cells": {
+      "fpvgate": [
+       "y",
+       "up to 50"
+      ],
+      "slaprf": [
+       "y",
+       "gate order on a track"
+      ],
+      "chrono-fpv": [
+       "p",
+       "records by track"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "group": "Sound and lights",
+   "features": [
+    {
+     "id": "voiceunit",
+     "label": "Spoken laps from the unit",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "y",
+       "speaker; headless needs an amp"
+      ],
+      "fpvgate": [
+       "p",
+       "voice packs on SD"
+      ],
+      "fpv-laptimer": [
+       "y",
+       "Pi speaker"
+      ],
+      "widscan58": [
+       "y",
+       "CYD speaker"
+      ]
+     }
+    },
+    {
+     "id": "voicepage",
+     "label": "Spoken laps on the page",
+     "hint": "",
+     "cells": {
+      "widscan58": "y",
+      "widscan58lcd": "y",
+      "fpvgate": "y",
+      "yanazoo": "y",
+      "fpv-laptimer": "y",
+      "c5mk": "y",
+      "slaprf": "y",
+      "helicrono": [
+       "y",
+       "Spanish voice"
+      ],
+      "chrono-fpv": [
+       "y",
+       "voice from the phone"
+      ]
+     }
+    },
+    {
+     "id": "tones",
+     "label": "Tones from the unit",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": "y",
+      "fpvgate": [
+       "y",
+       "buzzer"
+      ]
+     }
+    },
+    {
+     "id": "leds",
+     "label": "Status LEDs",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "p",
+       "headless light"
+      ],
+      "fpvgate": [
+       "y",
+       "10 presets"
+      ],
+      "lapdog": "y",
+      "starforge": [
+       "y",
+       "status LED"
+      ]
+     }
+    },
+    {
+     "id": "startlight",
+     "label": "Start-light strip",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "p",
+       "headless, untested"
+      ],
+      "fpvgate": [
+       "p",
+       "gate LEDs by webhook"
+      ]
+     }
+    },
+    {
+     "id": "buttons",
+     "label": "Buttons run a race",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "p",
+       "headless, untested"
+      ],
+      "lapdog": [
+       "y",
+       "BOOT arms"
+      ]
+     }
+    },
+    {
+     "id": "streamosd",
+     "label": "Overlay for live streaming",
+     "hint": "",
+     "cells": {
+      "fpvgate": "y"
+     }
+    }
+   ]
+  },
+  {
+   "group": "Goggles and the quad",
+   "features": [
+    {
+     "id": "osdbackpack",
+     "label": "Laps in goggles via ELRS backpack",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "d",
+       "on the to-do list"
+      ],
+      "fpvgate": [
+       "n",
+       "tried, removed from main"
+      ],
+      "yanazoo": [
+       "y",
+       "HDZero"
+      ],
+      "lapdog": [
+       "y",
+       "ESP-NOW OSD"
+      ],
+      "chrono-fpv": [
+       "y",
+       "HDZero OSD through a XIAO S3 bridge"
+      ]
+     }
+    },
+    {
+     "id": "osdfc",
+     "label": "Laps on the flight controller's OSD",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "d",
+       "GoggleLink"
+      ]
+     }
+    },
+    {
+     "id": "quaddata",
+     "label": "Data from the quad (name, VTX, armed)",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "d",
+       "GoggleLink"
+      ],
+      "yanazoo": [
+       "p",
+       "reads each radio's VTX setting over ELRS"
+      ]
+     }
+    },
+    {
+     "id": "vtxassign",
+     "label": "Timer sets each quad's channel",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "d",
+       "GoggleLink"
+      ]
+     }
+    },
+    {
+     "id": "armlock",
+     "label": "No arming before the start",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "d",
+       "arm release at the start; instant arm as an experiment"
+      ]
+     }
+    },
+    {
+     "id": "beacon",
+     "label": "Beacon on the quad as a second pass source",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "d",
+       "GoggleLink"
+      ]
+     }
+    },
+    {
+     "id": "raceprep",
+     "label": "One-button race prep",
+     "hint": "pilots, channels and quads set from the timer",
+     "cells": {
+      "widscan58lcd": [
+       "d",
+       "GoggleLink: names and VTX read, channels assigned"
+      ]
+     }
+    },
+    {
+     "id": "bfsettings",
+     "label": "Betaflight settings from the timer",
+     "hint": "no special flight controller",
+     "cells": {
+      "widscan58lcd": [
+       "d",
+       "GoggleLink over MSP"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "group": "Integration and tools",
+   "features": [
+    {
+     "id": "api",
+     "label": "API, webhooks or hooks",
+     "hint": "",
+     "cells": {
+      "fpvgate": [
+       "y",
+       "webhooks"
+      ],
+      "fpv-laptimer": [
+       "y",
+       "API, hooks, clients"
+      ],
+      "c5mk": [
+       "y",
+       "documented protocol, host library"
+      ],
+      "oft": [
+       "y",
+       "OFT Protocol: HTTP + WebSocket, mDNS"
+      ],
+      "slaprf": [
+       "y",
+       "REST (OpenAPI) and WebSocket API"
+      ]
+     }
+    },
+    {
+     "id": "cloud",
+     "label": "Website sync",
+     "hint": "",
+     "cells": {
+      "lapdog": "y",
+      "slaprf": [
+       "y",
+       "MultiGP chapter import and results upload"
+      ]
+     }
+    },
+    {
+     "id": "backup",
+     "label": "Settings backup and restore",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "d",
+       "download from the page"
+      ],
+      "fpvgate": [
+       "y",
+       "SD"
+      ],
+      "yanazoo": [
+       "y",
+       "SD"
+      ],
+      "fpv-laptimer": [
+       "y",
+       "database backup"
+      ],
+      "chrono-fpv": [
+       "y",
+       "one file"
+      ]
+     }
+    },
+    {
+     "id": "sd",
+     "label": "SD card",
+     "hint": "",
+     "cells": {
+      "fpvgate": "y",
+      "yanazoo": "y"
+     }
+    },
+    {
+     "id": "rtc",
+     "label": "Keeps the date (clock chip)",
+     "hint": "",
+     "cells": {
+      "widscan58lcd": [
+       "p",
+       "DS3231 on its own bus; first module faulty"
+      ]
+     }
+    },
+    {
+     "id": "demo",
+     "label": "Demo or simulator in the browser",
+     "hint": "",
+     "cells": {
+      "widscan58": "y",
+      "widscan58lcd": [
+       "y",
+       "three emulators"
+      ],
+      "fpv-laptimer": [
+       "p",
+       "replay mode"
+      ],
+      "slaprf": "y",
+      "oft": [
+       "y",
+       "oftd --fake simulator"
+      ],
+      "helicrono": [
+       "p",
+       "a mock server for the page, not online"
+      ]
+     }
+    },
+    {
+     "id": "replay",
+     "label": "Record and replay",
+     "hint": "",
+     "cells": {
+      "widscan58": "y",
+      "widscan58lcd": "y",
+      "fpv-laptimer": "y"
+     }
+    },
+    {
+     "id": "doom",
+     "label": "Plays DOOM",
+     "hint": "Just for fun: the shareware game on the unit",
+     "cells": {
+      "widscan58lcd": [
+       "y",
+       "touch unit and 1.47\""
+      ]
+     }
+    },
+    {
+     "id": "ai",
+     "label": "AI assistant or MCP server",
+     "hint": "An assistant in the app, or an MCP server for AI tools",
+     "cells": {
+      "slaprf": [
+       "y",
+       "in-app assistant and an MCP server (v0.1.11)"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-12-14",
+   "project": "chrono-fpv",
+   "text": "New: Chrono FPV, an unofficial Android app for C5MK receivers (beta): race modes, start lights, voice, a coach and stats, HDZero OSD."
+  },
+  {
+   "date": "2026-12-14",
+   "project": "helicrono",
+   "text": "New: Helicrono, a one-pilot ESP32 practice timer on an FPV monitor's receiver, with a Spanish phone page and voice."
+  },
+  {
+   "date": "2026-12-14",
+   "project": "slaprf",
+   "text": "v0.1.11: a PoE Ethernet bridge, an iPad app, a 240 FPS gate camera to check passes, auto thresholds, a spectrum and waterfall on the Debug page, and an AI assistant with an MCP server."
+  },
+  {
+   "date": "2026-12-12",
+   "project": "yanazoo",
+   "text": "v3.1.2: tournaments (lives, handicaps, rounds), results as images, races saved to SD and resumed, VTX settings read from the radios, and a carrier board with a case."
+  },
+  {
+   "date": "2026-12-11",
+   "project": "c5mk",
+   "text": "1.3.0: a live spectrum and waterfall dashboard, a browser lap timer for 1-4 pilots, updates over the link from FPVGate. An unofficial Android app (Chrono FPV) appeared."
+  },
+  {
+   "date": "2026-12-04",
+   "project": "starforge",
+   "text": "2.3.0: eight RotorHazard seats from one ESP32-C5 (XIAO C5), a second link over UART, FPVGate C5Link detection, and a RotorHazard plugin that flashes bare C5s."
+  },
+  {
+   "date": "2026-11-28",
+   "project": "widscan58lcd",
+   "text": "A 2.4 GHz page (spectrum and waterfall) on the touch unit; field tools planned (weather, Remote ID, analog monitor, Betaflight)."
+  },
+  {
+   "date": "2026-11-22",
+   "project": "oft",
+   "text": "New: Open FPV Timer, an open timer protocol with ESP32-C5 Nodes forked from widscan58, a PoE RP2350 Timer (or a Pi), a RotorHazard plugin and carrier-board drafts. Timer hardware not run yet."
+  },
+  {
+   "date": "2026-11-22",
+   "project": "slaprf",
+   "text": "v0.0.7: Bluetooth hub mode, an Android app, a REST + WebSocket API, a docs site with a web flasher."
+  },
+  {
+   "date": "2026-11-20",
+   "project": "yanazoo",
+   "text": "v2.2.x: web flasher page, and firmware updates from the timer's own page over the internet."
+  },
+  {
+   "date": "2026-11-22",
+   "project": "widscan58lcd",
+   "text": "The 1.47\" unit runs with its C5: tilt-to-play DOOM, screen auto-flip, wiring diagram for the C5-MINI kit."
+  },
+  {
+   "date": "2026-11-21",
+   "project": "widscan58lcd",
+   "text": "Renamed FPV 9000 (after DOOM's BFG 9000): Wi-Fi FPV9000, fpv9000.local. Still built on CapnBry's widscan58."
+  },
+  {
+   "date": "2026-11-19",
+   "project": "widscan58",
+   "text": "Stand-alone 2.8\" CYD touch display: monitor, lap timer with spoken laps from its speaker, power meter, GPIO setup, a RemoteID receiver, and flashing the C5 through it. An experimental 3.5\" ES3C35P (ESP32-S3, ST77922) target. C5 idle mode."
+  },
+  {
+   "date": "2026-11-19",
+   "project": "widscan58lcd",
+   "text": "DOOM on the touch unit and the 1.47\" mini (reboots into it). The mini runs the bridge on its board; its C5 link is not tried yet. RTC moved to its own bus."
+  },
+  {
+   "date": "2026-11-19",
+   "project": "fpvgate",
+   "text": "1.9.0 released: 8 pilots on one C5 with heats saved on the gate (Event Director), RotorHazard plugin 2, Waveshare Ethernet, voice packs, race start and stop from an ELRS radio switch (not tested on hardware)."
+  },
+  {
+   "date": "2026-11-19",
+   "project": "yanazoo",
+   "text": "v2.1.0: page loads in 2-3 requests (helps with many viewers), iPhone speech fixes, Wi-Fi client goes back to the router by itself and says why it could not join."
+  },
+  {
+   "date": "2026-11-19",
+   "project": "slaprf",
+   "text": "Now a full race management app (laptop or Pi): brackets and stages, MultiGP chapter import and upload, marshal review, horn and voice; runs RotorHazard and LapRF 8-Way hardware too. Browser flasher, 500 Hz sweep firmware."
+  },
+  {
+   "date": "2026-11-19",
+   "project": "starforge",
+   "text": "New: RotorHazard node firmware with an ESP32-C5 build that uses the chip's own radio (one pilot per board, untested on hardware)."
+  },
+  {
+   "date": "2026-11-13",
+   "project": "widscan58lcd",
+   "text": "Discussed: two receivers per gate, air horn start, settings backup by download, one-button race prep, arm release at the start, Betaflight settings from the timer, LapRF emulation for LiveTime, RotorHazard over the network."
+  },
+  {
+   "date": "2026-11-13",
+   "project": "yanazoo",
+   "text": "v2.0.1: start and false start by microphone, start delay, admin/viewer limits with a spectator screen, connection QR codes, settings backup to SD, restart everything."
+  },
+  {
+   "date": "2026-11-13",
+   "project": "fpvgate",
+   "text": "1.9.0 pre-release README: C5 multi-pilot, Event Mode with Elo seeding, Visual Marshal, ElevenLabs voices; now CC BY-NC-SA with a shop."
+  },
+  {
+   "date": "2026-11-13",
+   "project": "fpv-laptimer",
+   "text": "Sensor test for several boards side by side, per-board level view, guest pilots by channel name."
+  },
+  {
+   "date": "2026-11-13",
+   "project": "widscan58lcd",
+   "text": "Headless S3-Zero unit, Invite a viewer (QR), RTC fix on the touch unit's I2C plug."
+  }
+ ]
+}
